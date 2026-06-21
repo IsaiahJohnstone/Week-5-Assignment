@@ -25,7 +25,7 @@ int main(void)
         printf("8. Quit\n");
         printf("Enter choice (1-8): ");
 
-        scanf("%d", &choice);
+        fscanf(stdin,"%d", &choice);
 
         if (choice == 8)
         {
